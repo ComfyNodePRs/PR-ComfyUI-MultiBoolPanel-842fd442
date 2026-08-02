@@ -1,7 +1,7 @@
 [project]
 name = "multi-bool-panel"
-description = "Multiple named boolean toggle switches in a single node, each with an independent BOOLEAN output. Batch-apply to other nodes by name filter (widgets/bypass/mute)."
-version = "1.0.0"
+description = "Boolean toggle panel with no outputs: auto-detects target nodes by title prefix (panel named \"A\" controls nodes named \"A:...\") and applies widget/bypass/mute states."
+version = "2.0.0"
 license = { file = "LICENSE" }
 dependencies = []
 
