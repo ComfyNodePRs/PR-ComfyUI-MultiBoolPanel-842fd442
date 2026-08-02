@@ -1,0 +1,13 @@
+[project]
+name = "multi-bool-panel"
+description = "Multiple named boolean toggle switches in a single node, each with an independent BOOLEAN output. Batch-apply to other nodes by name filter (widgets/bypass/mute)."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/solidlime/ComfyUI-MultiBoolPanel"
+
+[tool.comfy]
+PublisherId = "solidlime"
+DisplayName = "Multi Bool Panel"
