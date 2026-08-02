@@ -1,4 +1,4 @@
-import { app } from "../../scripts/app.js";
+import { app } from "../../../scripts/app.js";
 
 const PANEL_TYPE = "SolidlimeMultiBoolPanel";
 const ROW_HEIGHT = 23;
